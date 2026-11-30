@@ -27,7 +27,7 @@ let package = Package(
   ],
   dependencies: [
     .package(
-      url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
+      url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git",
       exact: "8.5.2"
     ),
     .package(
