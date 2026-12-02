@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git",
-      exact: "8.5.2"
+      exact: "8.5.3"
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "DTExchangeAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/dtexchange/DTExchangeAdapter-8.5.2.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/dtexchange/DTExchangeAdapter-8.5.3.0.zip",
       checksum: "4e226c9cc35cabee9474d079821b1f47214ebcaff4bdbcd0be6fa5954f5b7902"
     ),
   ]
