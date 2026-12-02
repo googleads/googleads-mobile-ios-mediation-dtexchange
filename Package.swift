@@ -49,7 +49,7 @@ let package = Package(
       name: "DTExchangeAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/dtexchange/DTExchangeAdapter-8.5.3.0.zip",
-      checksum: "4e226c9cc35cabee9474d079821b1f47214ebcaff4bdbcd0be6fa5954f5b7902"
+      checksum: "9266ca52fdafce2babf4d277f10e406ff7e4faa45432a24119000915c7e46b94"
     ),
   ]
 )
